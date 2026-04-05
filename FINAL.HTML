@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davao Finest - iDate Revibe</title>
+    <style>
+        /* Base Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        /* --- SECTION 1: LANDSCAPE HOME PAGE --- */
+        #home {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            /* Using your picture as a full landscape background */
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('frontpage.png') no-repeat center center;
+            background-size: cover;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .scroll-btn {
+            padding: 12px 30px;
+            background: linear-gradient(45deg, #ff007f, #7928ca);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 15px rgba(255, 0, 128, 0.5);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .scroll-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 0, 128, 0.7);
+        }
+
+        /* --- SECTION 2: PORTRAIT SONG LIST --- */
+        #song-list {
+            max-width: 600px; /* Forces portrait layout on wider screens */
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #1a1a1a;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2rem;
+            color: #ff007f;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 1rem;
+            color: #a0a0a0;
+            margin-bottom: 30px;
+            font-weight: 400;
+        }
+
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.85rem;
+        }
+
+        th {
+            background-color: #262626;
+            color: #ff007f;
+            text-align: left;
+            padding: 12px 10px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: sticky;
+            top: 0;
+        }
+
+        td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #2a2a2a;
+            vertical-align: middle;
+        }
+
+        tr:nth-child(even) {
+            background-color: #202020;
+        }
+
+        tr:hover {
+            background-color: #2a2a2a;
+            color: #00ffff;
+        }
+
+        .score {
+            text-align: right;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            color: #00ffff;
+        }
+
+        .time {
+            color: #e0e0e0;
+        }
+
+        .lightning {
+            color: #ffe600;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 480px) {
+            table {
+                font-size: 0.75rem;
+            }
+            td, th {
+                padding: 8px 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section id="home">
+        <a href="#song-list" class="scroll-btn">View Song List ↓</a>
+    </section>
+
+    <section id="song-list">
+        <h1>iDate Song List</h1>
+        <h2>Perfect Scores & Combos</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Songs / Artists</th>
+                        <th>Time Release</th>
+                        <th style="text-align: right;">Perfect Score</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>160 - Eun Ji Won</td><td class="time">x8 (0:53)</td><td class="score">129,324</td></tr>
+                    <tr><td>160 (WTF) - Eun Ji Won</td><td class="time">x2 (2:01), x8 (0:54)</td><td class="score">212,104</td></tr>
+                    <tr><td>2 Different Tears - Wonder Girls</td><td class="time">x8 (1:23)</td><td class="score">162,145</td></tr>
+                    <tr><td>50 Ways To Say Goodbye - Train</td><td class="time">x8 (2:22), x7 (0:44)</td><td class="score">398,448</td></tr>
+                    <tr><td>A Red Sky - BigBang</td><td class="time">x8 + 1 (1:13)</td><td class="score">121,070</td></tr>
+                    <tr><td>Abracadabra - Brown Eyed Girls</td><td class="time">x2 + 1 (2:30), x8 (0:52)</td><td class="score">187,314</td></tr>
+                    <tr><td>Addicted To You - Shakira Ft. El Cata</td><td class="time">x2 (2:13), x8 + 1 (0:56)</td><td class="score">292,201</td></tr>
+                    <tr><td>Again & Again - 2PM</td><td class="time">x4 (3:04), x8 + 1 (1:18)</td><td class="score">261,355</td></tr>
+                    <tr><td>Amoled - Sondambi</td><td class="time">x2 + 1 (2:39), x8 + 1 (0:59)</td><td class="score">182,728</td></tr>
+                    <tr><td>Are You Crazy Enough ? - KimBaek</td><td class="time">x6 (2:46), x7 (1:01)</td><td class="score">239,610</td></tr>
+                    <tr><td>Ayyy Girl - JYJ Ft. Kanye West Malik</td><td class="time">x7 + 1 (1:07)</td><td class="score">72,936</td></tr>
+                    <tr><td>Babay - Zion. T</td><td class="time">x2 (3:15), x8 (1:14)</td><td class="score">166,588</td></tr>
+                    <tr><td>Back It Up - Jewelry</td><td class="time">x8 (1:47), x2 (0:15)</td><td class="score">188,517</td></tr>
+                    <tr><td>Bailando Por Del Mundo - Pitbull Ft. JM</td><td class="time">x2 (2:38), x8 (0:54)</td><td class="score">158,143</td></tr>
+                    <tr><td>Bang - After School</td><td class="time">x2 + 1 (2:43), x8 + 1 (0:59) > 3:04 <span class="lightning">⚡︎</span></td><td class="score">189,023</td></tr>
+                    <tr><td>Bare - FT Island</td><td class="time">x4 (2:53), x8 (1:10) > 3:27 <span class="lightning">⚡︎</span></td><td class="score">206,350</td></tr>
+                    <tr><td>Bean Dduk Bing Soo - Akdong Musician</td><td class="time">x2 (2:28), x8 (0:59)</td><td class="score">240,495</td></tr>
+                    <tr><td>Beautiful (Bonamana) - Super Junior</td><td class="time">x5 (2:47), x8 (0:59)</td><td class="score">284,680</td></tr>
+                    <tr><td>Bo Beep Bo Beep - T-ara</td><td class="time">x2 (3:23), x8 + 1 (2:07), x5 (0:37) > 1:04 <span class="lightning">⚡︎</span></td><td class="score">289,789</td></tr>
+                    <tr><td>Bon Voyage - K Will</td><td class="time">x7 + 1 (1:07)</td><td class="score">96,125</td></tr>
+                    <tr><td>Call Me - Hurgyungyoung</td><td class="time">x8 (0:57)</td><td class="score">153,304</td></tr>
+                    <tr><td>Call Me Maybe - Carly Rae Jepsen</td><td class="time">x8 (1:41), x3 (0:21)</td><td class="score">302,414</td></tr>
+                    <tr><td>Can't Nobody - 2NE1</td><td class="time">x2 + 1 (2:43), x8 + 1 (1:07)</td><td class="score">205,360</td></tr>
+                    <tr><td>Candy - Back Ji Young</td><td class="time">x4 (2:45), x8 (0:53)</td><td class="score">209,352</td></tr>
+                    <tr><td>Celepretty - Park Boram</td><td class="time">x8 (2:00), x8 (0:46)</td><td class="score">479,091</td></tr>
+                    <tr><td>Chitty Chitty Bang Bang - Lee Hyolee</td><td class="time">x4 (2:26), x8 (1:04)</td><td class="score">216,500</td></tr>
+                    <tr><td>Circus - Mc Mong</td><td class="time">x7 + 1 (1:05)</td><td class="score">81,629</td></tr>
+                    <tr><td>Clap Your Hands - 2NE1</td><td class="time">x8 + 1 (1:17)</td><td class="score">189,732</td></tr>
+                    <tr><td>Como Explicarte - J Alvarez</td><td class="time">x8 (1:10)</td><td class="score">88,842</td></tr>
+                    <tr><td>Cositas Que Haciamos - Farukko</td><td class="time">x7 (1:15) > 0:16 <span class="lightning">⚡︎</span>b</td><td class="score">86,338</td></tr>
+                    <tr><td>Crooked - G. Dragon</td><td class="time">x8 (2:01), x5 (0:26) > 2:01 <span class="lightning">⚡︎</span></td><td class="score">189,327</td></tr>
+                    <tr><td>Damaged Lady - Kara</td><td class="time">x8 + 1 (1:12)</td><td class="score">203,972</td></tr>
+                    <tr><td>Dance Again - Jennifer Lopez Ft. Pitbull</td><td class="time">x4 (2:49), x8 (0:57)</td><td class="score">326,782</td></tr>
+                    <tr><td>Dancing Queen - Girls Generation</td><td class="time">x8 (1:43), x4 (0:22) > 0:36 <span class="lightning">⚡︎</span></td><td class="score">236,538</td></tr>
+                    <tr><td>Dash - Red Apple</td><td class="time">x4 + 1 (2:21), x8 (1:01)</td><td class="score">265,059</td></tr>
+                    <tr><td>Day To Day - BigBang</td><td class="time">x3 (3:03), x8 + 1 (1:01)</td><td class="score">190,941</td></tr>
+                    <tr><td>Die Young - Ke$sha</td><td class="time">x6 (2:40), x8 (0:55)</td><td class="score">358,859</td></tr>
+                    <tr><td>Disco Disco - KimBaek</td><td class="time">x8 (1:03)</td><td class="score">117,073</td></tr>
+                    <tr><td>Don't Go - Mike Chan</td><td class="time">x4 + 1 (2:58), x8 (1:13)</td><td class="score">203,480</td></tr>
+                    <tr><td>Don't Hate Me - Epik High</td><td class="time">x7 (2:17), x8 (0:51)</td><td class="score">431,187</td></tr>
+                    <tr><td>Everybody - Shinee</td><td class="time">x4 (3:19), x4 (2:16), x4 (1:13), x3 (0:18) > <span class="lightning">⚡︎</span>a</td><td class="score">109,800</td></tr>
+                    <tr><td>Everybody On The Dance Floor - KimBaek</td><td class="time">x8 (0:54)</td><td class="score">107,654</td></tr>
+                    <tr><td>Everbody Talks - Neon Trees</td><td class="time">x7 (2:09), x8 (0:42)</td><td class="score">391,610</td></tr>
+                    <tr><td>Fire - 2NE1</td><td class="time">x3 (2:57), x8 + 1 (0:55)</td><td class="score">148,972</td></tr>
+                    <tr><td>Fly - Mike Chan</td><td class="time">x8 (1:03)</td><td class="score">74,037</td></tr>
+                    <tr><td>Freestyle - 4 Minute</td><td class="time">x4 (2:34), x8 (1:03)</td><td class="score">309,042</td></tr>
+                    <tr><td>Friday - C.N Blue</td><td class="time">x3 (2:41), x8 + 1 (0:54)</td><td class="score">168,928</td></tr>
+                    <tr><td>Funky Town - Lipps Inc.</td><td class="time">x4 (3:00), x8 + 1 (1:01)</td><td class="score">316,227</td></tr>
+                    <tr><td>Ganbuk HandsomGuy - Jung Hyeong Don</td><td class="time">x4 (2:14), x8 (0:53)</td><td class="score">274,031</td></tr>
+                    <tr><td>Gangnam Style - PSY</td><td class="time">x8 + 1 (1:42), x3 (0:15)</td><td class="score">150,355</td></tr>
+                    <tr><td>Gangnam style - PSY</td><td class="time">x4 + 1 (2:40), x8 (0:59) > 2:40 <span class="lightning">⚡︎</span>c 2:33 <span class="lightning">⚡︎</span>g</td><td class="score">281,087</td></tr>
+                    <tr><td>Gentleman - PSY</td><td class="time">x3 (2:35), x8 (1:04)</td><td class="score">279,439</td></tr>
+                    <tr><td>God Of Music - Seventeen</td><td class="time">x7 (2:35), x8 (1:01)</td><td class="score">547,012</td></tr>
+                    <tr><td>Goodbye Baby - Miss A</td><td class="time">x6 (2:43), x8 (0:59)</td><td class="score">310,563</td></tr>
+                    <tr><td>Growl - EXO</td><td class="time">x8 (1:10)</td><td class="score">156,367</td></tr>
+                    <tr><td>Heartbeat - 2PM</td><td class="time">x2 + 1 (2:26), x8 (0:54)</td><td class="score">178,365</td></tr>
+                    <tr><td>Hip Song - Rain</td><td class="time">x3 + 1 (2:26), x8 (0:56)</td><td class="score">190,253</td></tr>
+                    <tr><td>His Voice - Seeya</td><td class="time">x8 + 1 (1:14), x2 (0:09)</td><td class="score">180,749</td></tr>
+                    <tr><td>Honey - Kara</td><td class="time">x2 (3:05), x8 + 1 (1:01)</td><td class="score">119,176</td></tr>
+                    <tr><td>Hoot - Girls Generation</td><td class="time">x8 + 1 (1:31), x3 (0:16)</td><td class="score">228,377</td></tr>
+                    <tr><td>Hot Issue - 4 Minute</td><td class="time">x3 (2:39), x8 (1:02)</td><td class="score">230,898</td></tr>
+                    <tr><td>HUH - 4 Minute</td><td class="time">x2 + 1 (2:58), x8 + 1 (1:18) > 2:20 <span class="lightning">⚡︎</span></td><td class="score">176,593</td></tr>
+                    <tr><td>I and I - KimBaek</td><td class="time">x8 (0:59)</td><td class="score">102,570</td></tr>
+                    <tr><td>I Can’t Live Because Of You - Seo In Kook</td><td class="time">x8 + 1 (1:12)</td><td class="score">174,552</td></tr>
+                    <tr><td>I Don’t Care - 2NE1</td><td class="time">x3 + 1 (3:01), x8 (1:12)</td><td class="score">158,734</td></tr>
+                    <tr><td>I Don’t Give You - 4 Minute</td><td class="time">x3 (2:32), x8 + 2 (0:50)</td><td class="score">183,745</td></tr>
+                    <tr><td>I Need U - BTS</td><td class="time">x3 (2:59), x8 (2:08), x8 (0:45)</td><td class="score">735,946</td></tr>
+                    <tr><td>I Wanna Go - Britney Spears</td><td class="time">x7 (2:37), x8 (0:46)</td><td class="score">436,746</td></tr>
+                    <tr><td>I’m The Best - 2NE1</td><td class="time">x4 (2:29), x8 (0:59) > 2:07 <span class="lightning">⚡︎</span></td><td class="score">222,248</td></tr>
+                    <tr><td>Indian Boy - Mc Mong</td><td class="time">x8 (1:08)</td><td class="score">176,151</td></tr>
+                    <tr><td>Insomia - Wheesung</td><td class="time">x8 (1:00)</td><td class="score">110,641</td></tr>
+                    <tr><td>Intentalo - 3 Ball Mty</td><td class="time">x3 + 1 (2:22), x8 + 1 (0:56)</td><td class="score">308,002</td></tr>
+                    <tr><td>Juliet - Shinee</td><td class="time">x8 + 1 (1:13)</td><td class="score">219,841</td></tr>
+                    <tr><td>Jumping - Kara</td><td class="time">x8 + 1 (1:10)</td><td class="score">162,487</td></tr>
+                    <tr><td>Keep On Moving - KimBaek</td><td class="time">x8 (0:59)</td><td class="score">106,302</td></tr>
+                    <tr><td>L.O.V.E - B.E.G</td><td class="time">x3 (2:48), x8 + 1 (0:53)</td><td class="score">149,962</td></tr>
+                    <tr><td>Leave Me Alone (Mix) - Mike Chan</td><td class="time">x8 + 1 (1:08)</td><td class="score">112,884</td></tr>
+                    <tr><td>Let Me In - Kim Baek</td><td class="time">x8 (1:15)</td><td class="score">117,978</td></tr>
+                    <tr><td>Like This - Wonder Girls</td><td class="time">x7 (0:57)</td><td class="score">76,116</td></tr>
+                    <tr><td>Lollipop - BigBang</td><td class="time">x8 (0:53)</td><td class="score">105,424</td></tr>
+                    <tr><td>Lollipop Part 2 - BigBang</td><td class="time">x2 (2:47), x8 + 1 (0:55)</td><td class="score">180,225</td></tr>
+                    <tr><td>Lonely - Outsider</td><td class="time">x8 (0:59)</td><td class="score">160,773</td></tr>
+                    <tr><td>Love Cuts - Gil Me</td><td class="time">x8 (1:34)</td><td class="score">197,229</td></tr>
+                    <tr><td>Love Ya - SS501</td><td class="time">x4 + 2 (2:26), x8 + 1 (1:00)</td><td class="score">225,789</td></tr>
+                    <tr><td>Lovey-Dovey - T-ara</td><td class="time">x3 (2:55), x8 (1:02)</td><td class="score">187,223</td></tr>
+                    <tr><td>Lupin - Kara</td><td class="time">x2 + 1 (2:32), x8 + 1 (0:54)</td><td class="score">158,595</td></tr>
+                    <tr><td>Mad Life - KimBaek</td><td class="time">x8 (1:07)</td><td class="score">117,970</td></tr>
+                    <tr><td>Magic - Secret</td><td class="time">x2 + 1 (2:46), x8 (1:16)</td><td class="score">221,798</td></tr>
+                    <tr><td>Make A Wish - Girls Generation</td><td class="time">x3 (2:46), x8 (1:04)</td><td class="score">226,284</td></tr>
+                    <tr><td>Man In Love - Infinite</td><td class="time">x4 (2:36), x8 (1:00)</td><td class="score">294,108</td></tr>
+                    <tr><td>Melody From Sugar - KimBaek</td><td class="time">x8 (0:56)</td><td class="score">107,745</td></tr>
+                    <tr><td>Mi Prefieres A Mi - Arcangel</td><td class="time">x8 + 1 (0:47)</td><td class="score">89,963</td></tr>
+                    <tr><td>MIROTIC - Dong Bang Shin Gi</td><td class="time">x7 (1:01)</td><td class="score">71,763</td></tr>
+                    <tr><td>Missing You - G-Dragon</td><td class="time">x3 (2:53), x8 (1:03)</td><td class="score">184,183</td></tr>
+                    <tr><td>Mister - Kara</td><td class="time">x2 (2:44), x8 (0:57) > 0:20 <span class="lightning">⚡︎</span></td><td class="score">155,317</td></tr>
+                    <tr><td>Moon In A Day - Mike Chan</td><td class="time">x8 + 1 (1:17)</td><td class="score">143,545</td></tr>
+                    <tr><td>Mosquito - KimBaek</td><td class="time">x2 + 1 (2:44), x6 (0:51) > 1:42 <span class="lightning">⚡︎</span></td><td class="score">60,529</td></tr>
+                    <tr><td>Moves Like Jagger - Maroon 5</td><td class="time">x5 (2:20), x8 (0:59)</td><td class="score">326,118</td></tr>
+                    <tr><td>Mr. Bang Bang - Dal Shabet</td><td class="time">x8 + 1 (1:41), x3 (0:20)</td><td class="score">180,089</td></tr>
+                    <tr><td>Mr. Simple - Super Junior</td><td class="time">x6 (2:51), x8 (1:06)</td><td class="score">342,808</td></tr>
+                    <tr><td>Mr. Taxi - Girls Generation</td><td class="time">x2 (2:52), x8 (1:01)</td><td class="score">159,651</td></tr>
+                    <tr><td>Muzik - 4 Minute</td><td class="time">x4 + 1 (2:42), x8 (0:56)</td><td class="score">216,104</td></tr>
+                    <tr><td>My Love Romance - Namola Family</td><td class="time">x8 (1:48), x3 (0:23)</td><td class="score">153,941</td></tr>
+                    <tr><td>Mystic View - KimBaek</td><td class="time">x7 + 1 (0:53)</td><td class="score">97,536</td></tr>
+                    <tr><td>My Style - B.E.G</td><td class="time">x7 (2:13), x4 + 1 (0:10) > 2:12,1:54,1:40 <span class="lightning">⚡︎</span></td><td class="score">100,033</td></tr>
+                    <tr><td>Nengmyun - Jessica & Pakmyungsu</td><td class="time">x8 (1:47), x3 (0:26) > 2:48 <span class="lightning">⚡︎</span></td><td class="score">141,157</td></tr>
+                    <tr><td>No Piensas En Mi - Coscullela</td><td class="time">x2 + 1 (2:23), x8 + 1 (0:51)</td><td class="score">144,753</td></tr>
+                    <tr><td>No. 9 - T-ara</td><td class="time">x4 (3:02), x4 (2:03), x5 (0:55), x2 + 1 (0:10) <span class="lightning">⚡︎</span>a</td><td class="score">233,959</td></tr>
+                    <tr><td>Nobody - Wonder Girls</td><td class="time">x4 (2:42), x8 (0:52)</td><td class="score">200,311</td></tr>
+                    <tr><td>Nu ABO - F(x)</td><td class="time">x2 + 1 (3:02), x8 + 1 (1:22)</td><td class="score">245,120</td></tr>
+                    <tr><td>Oh Yeah - 10 cm</td><td class="time">x4 (2:07), x8 + 1 (0:52)</td><td class="score">294,357</td></tr>
+                    <tr><td>Oh ! - Girls Generation</td><td class="time">x8 + 2 (1:05)</td><td class="score">144,486</td></tr>
+                    <tr><td>One - Epik Huh</td><td class="time">x3 (2:52), x8 (0:58)</td><td class="score">150,480</td></tr>
+                    <tr><td>Paradise - T-Max</td><td class="time">x3 + 1 (3:15), x8 + 1 (1:13)</td><td class="score">180,059</td></tr>
+                    <tr><td>Party in My Bag - KimBaek</td><td class="time">x8 (0:57)</td><td class="score">103,529</td></tr>
+                    <tr><td>Pasarela - Daddy Yankee</td><td class="time">x3 + 1 (2:38), x8 + 1 (1:02) > 2:19 <span class="lightning">⚡︎</span></td><td class="score">233,942</td></tr>
+                    <tr><td>Passion of Freedom - KimBaek</td><td class="time">x7 + 1 (0:54)</td><td class="score">94,246</td></tr>
+                    <tr><td>Piana - Gain</td><td class="time">x4 (3:10), x8 + 2 (0:58) > 2:43 <span class="lightning">⚡︎</span></td><td class="score">189,468</td></tr>
+                    <tr><td>Positive Movement - KimBaek</td><td class="time">x8 (1:08)</td><td class="score">119,887</td></tr>
+                    <tr><td>Psychic Police - KimBaek</td><td class="time">x8 (1:14)</td><td class="score">107,668</td></tr>
+                    <tr><td>Pumpkin - KimBaek</td><td class="time">x8 (1:28), x3 (0:20) > 0:54 <span class="lightning">⚡︎</span></td><td class="score">154,207</td></tr>
+                    <tr><td>Purple Orange - KimBaek</td><td class="time">x7 + 1 (1:13)</td><td class="score">102,904</td></tr>
+                    <tr><td>Really Really - Dalmatian</td><td class="time">x8 (2:18), x8 (0:48)</td><td class="score">433,972</td></tr>
+                    <tr><td>Reggae on Jah - KimBaek</td><td class="time">x7 + 1 (1:05)</td><td class="score">89,582</td></tr>
+                    <tr><td>Return - Koyote</td><td class="time">x4 (2:36), x8 (1:00)</td><td class="score">221,846</td></tr>
+                    <tr><td>Ride The Rhythym - KimBaek</td><td class="time">x8 (1:01)</td><td class="score">121,464</td></tr>
+                    <tr><td>Right Now - KimBaek</td><td class="time">x8 (1:07)</td><td class="score">109,738</td></tr>
+                    <tr><td>Rocking - Teen Top</td><td class="time">x8 (1:39), x4 (0:15) > 0:53 <span class="lightning">⚡︎</span></td><td class="score">211,641</td></tr>
+                    <tr><td>Rockstar - Norazo</td><td class="time">x4 (2:50), x8 (0:55)</td><td class="score">197,049</td></tr>
+                    <tr><td>Roly-Poly - T-ara</td><td class="time">x8 (2:20), x6 (0:36) > 1:35 <span class="lightning">⚡︎</span></td><td class="score">261,633</td></tr>
+                    <tr><td>Scene Of The Moment - KimBaek</td><td class="time">x2 (3:08), x8 + 1 (1:17)</td><td class="score">214,372</td></tr>
+                    <tr><td>Sexy Karma - KimBaek</td><td class="time">x7 (0:50)</td><td class="score">94,213</td></tr>
+                    <tr><td>She Was Dead - SR 71</td><td class="time">x5 (1:46), x8 (0:46)</td><td class="score">306,264</td></tr>
+                    <tr><td>Shock - Beast</td><td class="time">x4 + 1 (2:37), x8 (0:57)</td><td class="score">226,043</td></tr>
+                    <tr><td>Show Me What You Got - KimBaek</td><td class="time">x8 (1:03)</td><td class="score">107,311</td></tr>
+                    <tr><td>Smile Boy - Seung Ki Lee</td><td class="time">x2 (2:30), x8 (1:00)</td><td class="score">132,116</td></tr>
+                    <tr><td>So Hot - Wonder Girls</td><td class="time">x2 + 1 (2:28), x8 (1:00)</td><td class="score">166,475</td></tr>
+                    <tr><td>Sorry For Party Rocking - LMFAO</td><td class="time">x8 (1:44), x3 (0:25) > 0:55 ↓ ⚡︎p</td><td class="score">134,558</td></tr>
+                    <tr><td>Sorry Sorry - Super Junior</td><td class="time">x3 (3:00), x8 + 1 (1:01)</td><td class="score">151,812</td></tr>
+                    <tr><td>Soul Vibe - KimBaek</td><td class="time">x8 (1:21)</td><td class="score">125,641</td></tr>
+                    <tr><td>Still Alive - BigBang</td><td class="time">x8 (0:58)</td><td class="score">115,526</td></tr>
+                    <tr><td>Strong Girl - Jewelry</td><td class="time">x8 + 3 (1:12)</td><td class="score">179,121</td></tr>
+                    <tr><td>Super Man - Norazuo</td><td class="time">x2 + 2 (2:31), x8 + 1 (0:48)</td><td class="score">151,539</td></tr>
+                    <tr><td>Taste of Love - KimBaek</td><td class="time">x5 (2:48), x8 + 1 (0:58)</td><td class="score">257,385</td></tr>
+                    <tr><td>Tedious - Bae Seul Gi</td><td class="time">x3 (3:09), x8 (1:10)</td><td class="score">179,861</td></tr>
+                    <tr><td>Tell Me - Wonder Girls</td><td class="time">x8 (1:48), x3 (0:17)</td><td class="score">175,283</td></tr>
+                    <tr><td>The Real Deal - KimBaek</td><td class="time">x8 + 1 (1:54), x2 (0:25) > 1:43 <span class="lightning">⚡︎</span></td><td class="score">158,563</td></tr>
+                    <tr><td>Tickling Earthquake - KimBaek</td><td class="time">x8 (1:03)</td><td class="score">106,405</td></tr>
+                    <tr><td>Titanium - David Guetta</td><td class="time">x6 (2:56), x8 (1:01)</td><td class="score">265,888</td></tr>
+                    <tr><td>Turn It Up - T.O.P</td><td class="time">x8 + 1 (1:19)</td><td class="score">230,386</td></tr>
+                    <tr><td>Unforgettable (Mix) - Mike Chan</td><td class="time">x8 + 1 (0:58)</td><td class="score">114,435</td></tr>
+                    <tr><td>Vari2ty - Jewelry</td><td class="time">x8 + 1 (1:38), x3 (0:20)</td><td class="score">172,038</td></tr>
+                    <tr><td>Very Good - Block B</td><td class="time">x8 + 1 (1:45), x4 (0:22)</td><td class="score">216,539</td></tr>
+                    <tr><td>Wanna - Kara</td><td class="time">x3 + 1 (2:22), x8 + 1 (0:46)</td><td class="score">201,127</td></tr>
+                    <tr><td>Warmed Up - GG</td><td class="time">x4 (2:39), x8 + 2 (1:01) > 0:46 <span class="lightning">⚡︎</span></td><td class="score">254,238</td></tr>
+                    <tr><td>What A Girl - 4 Minute</td><td class="time">x8 (1:16)</td><td class="score">156,047</td></tr>
+                    <tr><td>Whistle - Florida</td><td class="time">x2 (3:24), x8 (1:25)</td><td class="score">226,004</td></tr>
+                    <tr><td>Without U - 2 PM</td><td class="time">x2 + 1 (2:30), x8 + 1 (0:56)</td><td class="score">187,251</td></tr>
+                    <tr><td>Y - MBLAQ</td><td class="time">x8 + 1 (1:35), x2 (0:09) > 0:35 <span class="lightning">⚡︎</span></td><td class="score">187,251</td></tr>
+                    <tr><td>Yo Te Esperare - Cali Y Dandee</td><td class="time">x8 (1:37)</td><td class="score">192,428</td></tr>
+                    <tr><td>You Are Shining Star - KimBaek</td><td class="time">x8 (0:54)</td><td class="score">122,680</td></tr>
+                    <tr><td>You Make Me Crazy – T-ara</td><td class="time">x2 + 1 (2:30), x8 (0:58)</td><td class="score">197,136</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+</body>
+</html>
